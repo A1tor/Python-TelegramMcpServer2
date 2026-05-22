@@ -1,0 +1,54 @@
+# ─── Secrets / per-machine config ──────────────────────────────────────────────
+# Real Telegram API credentials and absolute paths must never be committed.
+# Commit *.example templates instead.
+config/credentials.json
+config/mcpServersConfig.json
+.env
+.env.*
+!.env.example
+
+# Telethon session files (full account access if leaked)
+*.session
+*.session-journal
+
+# ─── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ─── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ─── uv ────────────────────────────────────────────────────────────────────────
+# Keep uv.lock committed (reproducible installs). Ignore caches only.
+.uv-cache/
+
+# ─── Logs / runtime artefacts ──────────────────────────────────────────────────
+logs/
+*.log
+
+# ─── Editors / OS ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Claude Code local state ───────────────────────────────────────────────────
+.claude/settings.local.json
